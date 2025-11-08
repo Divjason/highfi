@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Low‑Fi · 결제</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body data-page="checkout">
+  
+<header class="header">
+  <div class="container">
+    <div class="row">
+      <a class="logo" href="index.html">Wireframe</a>
+      <div class="search">
+        <input placeholder="검색 (예: 샐러드, 티셔츠)"/>
+        <button>검색</button>
+      </div>
+      <a href="checkout.html" class="btn">장바구니 <span class="badge" data-cart-badge>0</span></a>
+    </div>
+    <nav class="nav">
+      <a href="index.html">홈</a>
+      <a href="category.html">카테고리</a>
+      <a href="category.html?cat=식품">식품</a>
+      <a href="category.html?cat=패션">패션</a>
+      <a href="category.html?cat=리빙">리빙</a>
+      <a href="category.html?cat=디지털">디지털</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <section class="section">
+      <h2>장바구니</h2>
+      <table class="table">
+        <thead><tr><th>상품</th><th>가격</th><th>수량</th><th>소계</th><th></th></tr></thead>
+        <tbody id="cart-body"></tbody>
+      </table>
+      <div id="cart-empty" style="display:none;padding:10px;color:#777">장바구니가 비어있습니다.</div>
+      <div class="totals" id="cart-totals">총 0원</div>
+      <div style="display:flex;gap:8px;justify-content:flex-end">
+        <a class="btn" href="category.html">계속 쇼핑</a>
+        <button class="btn primary" id="pay-now">결제하기</button>
+      </div>
+    </section>
+    <section class="section">
+      <h2>배송 정보 (와이어)</h2>
+      <div class="card" style="padding:12px">주소 입력, 배송 일정 선택, 쿠폰/포인트 적용 UI 자리 표시</div>
+    </section>
+  </main>
+  
+<footer class="footer">
+  <div class="container">© 2025 Original Low‑Fi Wireframe · 교육용 데모</div>
+</footer>
+<script src="app.js"></script>
+
+</body>
+</html>

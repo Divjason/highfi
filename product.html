@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Low‑Fi · 상품상세</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body data-page="product">
+  
+<header class="header">
+  <div class="container">
+    <div class="row">
+      <a class="logo" href="index.html">Wireframe</a>
+      <div class="search">
+        <input placeholder="검색 (예: 샐러드, 티셔츠)"/>
+        <button>검색</button>
+      </div>
+      <a href="checkout.html" class="btn">장바구니 <span class="badge" data-cart-badge>0</span></a>
+    </div>
+    <nav class="nav">
+      <a href="index.html">홈</a>
+      <a href="category.html">카테고리</a>
+      <a href="category.html?cat=식품">식품</a>
+      <a href="category.html?cat=패션">패션</a>
+      <a href="category.html?cat=리빙">리빙</a>
+      <a href="category.html?cat=디지털">디지털</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <div class="pdp">
+      <div class="photo">상품 이미지</div>
+      <div class="info">
+        <h1 id="p-title" style="margin:0">상품명</h1>
+        <div class="price" id="p-price">0원</div>
+        <div class="row">
+          <label>옵션</label>
+          <select id="p-option"></select>
+          <input id="p-qty" type="number" min="1" value="1"/>
+        </div>
+        <div class="kv">
+          <div>배송</div><div>일반/새벽 선택</div>
+          <div>반품</div><div>수령 후 7일 이내</div>
+          <div>필수정보</div><div>요약 정보 표시 (로우파이)</div>
+        </div>
+        <div class="row">
+          <button class="btn primary" id="add-btn">장바구니 담기</button>
+          <a class="btn" href="checkout.html">바로 결제</a>
+        </div>
+      </div>
+    </div>
+    <section class="section">
+      <h2>후기 요약 (와이어)</h2>
+      <div class="card" style="padding:12px">사진후기/별점순/최신순 필터 자리표시</div>
+    </section>
+  </main>
+  
+<footer class="footer">
+  <div class="container">© 2025 Original Low‑Fi Wireframe · 교육용 데모</div>
+</footer>
+<script src="app.js"></script>
+
+</body>
+</html>
